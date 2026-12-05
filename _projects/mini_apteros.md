@@ -4,7 +4,7 @@ title: mini-apteros
 description: autonomous reusable launcher
 img: assets/img/fusee_1.jpeg
 importance: 2
-category: work
+category: fun
 giscus_comments: true
 ---
 

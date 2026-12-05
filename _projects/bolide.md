@@ -4,7 +4,7 @@ title: Bolide
 description: automous car race
 img: assets/img/cars.jpeg
 importance: 1
-category: work
+category: fun
 related_publications: true
 ---
 
