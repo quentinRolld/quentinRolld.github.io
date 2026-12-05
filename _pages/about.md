@@ -48,3 +48,6 @@ I am a French PhD candidate at CEA List Saclay, in collaboration with INRIA Nanc
 [Github](https://github.com/quentinRolld) - 
 [X](https://x.com/quentin_rollnd) -
 [LetterBox](https://boxd.it/ccQ01)
+
+My research in a nutshell:
+My goal is to quantify the quality of a robotic system's states (at a very high level of definition with multimodal data), to make robot imitation learning safer and more adaptive. Building on FIDeL and Robot-WATCHDOG, two real-time failure detectors trained exclusively on successful demonstrations, we explore how to distinguish actual task failures from harmless deviations. My research focuses on two complementary directions: using detected failures to trigger timely human interventions during robot execution, and leveraging failure signals to guide policy fine-tuning through a learned, action-conditioned failure critic. To do that, we combine interactive imitation learning, adaptive calibration, and human corrective feedback. The overall goal is to reduce the need for human supervision while enabling robots to improve beyond their initial demonstrations.
