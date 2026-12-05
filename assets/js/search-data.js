@@ -236,6 +236,9 @@ ninja.data = [{
           section: "News",},{id: "news-publication-accepted-at-corl-2026",
           title: 'Publication accepted at CoRL 2026 🎉🎉🎉 🧠🤖',
           description: "",
+          section: "News",},{id: "news-submission-to-rss-2027",
+          title: 'Submission to RSS 2027',
+          description: "",
           section: "News",},{id: "projects-cansat",
           title: 'Cansat',
           description: "automous flying robot",
@@ -279,18 +282,18 @@ ninja.data = [{
           window.open("mailto:%71%75%65%6E%74%69%6E.%72%6F%6C%6C%61%6E%64%32@%63%65%61.%66%72", "_blank");
         },
       },{
-        id: 'social-ieee',
-        title: 'IEEE Xplore',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://ieeexplore.ieee.org/author/478922/", "_blank");
-        },
-      },{
         id: 'social-linkedin',
         title: 'LinkedIn',
         section: 'Socials',
         handler: () => {
           window.open("https://www.linkedin.com/in/quentinrolland", "_blank");
+        },
+      },{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=NfWmqhMAAAAJ", "_blank");
         },
       },{
       id: 'light-theme',
